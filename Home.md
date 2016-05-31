@@ -7,18 +7,11 @@ Any advice or idea will be considered.
 ***  
 
 ## INDICE
-1. Diseño de Arte.
-2. Mecánicas.
-3. Mnu.
-4. Mapa de test.
-5. Nivel.
-6. Extras.
+1. [[Diseño de Arte|Diseño-de-Arte]]
+2. [[Mecánicas|Mecanicas]]
+3. [[Mnu|Mnu]]
+4. [[Mapa de test|Mapa-de-test]]
+5. [[Nivel|Nivel]]
+6. [[Extras|Extras]]
 
 ***  
-
-## Diseño de Arte.
-## Mecánicas.
-## Mnu.
-## Mapa de test.
-## Nivel.
-## Extras.
